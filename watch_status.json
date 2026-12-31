@@ -1,0 +1,14 @@
+{
+ "start_ts": 1798756599.1456378,
+ "start_utc": "2026-12-31T22:36:39Z",
+ "host": "runnervmee2he",
+ "duration_min": 180.0,
+ "poll_s": 45.0,
+ "polls": 0,
+ "replies_9898": [],
+ "spoof_runs": [],
+ "sweeps": [],
+ "state": "running",
+ "last_check_utc": "2026-12-31T22:36:39Z",
+ "elapsed_s": 0.0
+}
