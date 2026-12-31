@@ -4,7 +4,7 @@
  "host": "runnervmee2he",
  "duration_min": 180.0,
  "poll_s": 45.0,
- "polls": 81,
+ "polls": 97,
  "replies_9898": [],
  "spoof_runs": [],
  "sweeps": [
@@ -619,9 +619,111 @@
     }
    },
    "new_ports": []
+  },
+  {
+   "ts_utc": "2026-12-31T23:55:05Z",
+   "result": {
+    "86.105.224.20": {
+     "responders": [
+      8002,
+      8003,
+      8004,
+      8010
+     ],
+     "detail": {
+      "8002": [
+       {
+        "len": 48,
+        "first": 192,
+        "hex": "c00000000108b2550d34978688b4086cb7799a75233c2d004016accb84aac7271104dcefcdbb93fae23f069c8cd6c749",
+        "version": "00000001",
+        "kind": "Initial",
+        "dt": 0.146,
+        "from": "86.105.224.20:8002",
+        "label": "sweep"
+       }
+      ],
+      "8003": [
+       {
+        "len": 48,
+        "first": 195,
+        "hex": "c30000000108df344f78ae040aa30859941bd7d79b29250040164b5ac23ff390df6f1887a88d763c4dd22295151119ed",
+        "version": "00000001",
+        "kind": "Initial",
+        "dt": 0.145,
+        "from": "86.105.224.20:8003",
+        "label": "sweep"
+       }
+      ],
+      "8004": [
+       {
+        "len": 48,
+        "first": 192,
+        "hex": "c00000000108a9eb2697d72d775f0804ad349c3daa9b9c0040162ace201b4bf6297f2559be0c68bb5cc299406bf91155",
+        "version": "00000001",
+        "kind": "Initial",
+        "dt": 0.146,
+        "from": "86.105.224.20:8004",
+        "label": "sweep"
+       }
+      ],
+      "8010": [
+       {
+        "len": 48,
+        "first": 194,
+        "hex": "c20000000108140b28789c329011084d275e704f0b16f600401687976b8def2d55743a659fbaafddc1787844871a0b1d",
+        "version": "00000001",
+        "kind": "Initial",
+        "dt": 0.146,
+        "from": "86.105.224.20:8010",
+        "label": "sweep"
+       }
+      ]
+     }
+    },
+    "155.254.22.14": {
+     "responders": [
+      8004
+     ],
+     "detail": {
+      "8004": [
+       {
+        "len": 124,
+        "first": 240,
+        "hex": "f00000000108c7927cc7606f72810868eea04b7642bfbfa5dae8b720658e899b5231fce50b00000000000000000000ff",
+        "version": "00000001",
+        "kind": "Retry",
+        "dt": 0.037,
+        "from": "155.254.22.14:8004",
+        "label": "sweep"
+       }
+      ]
+     }
+    },
+    "45.154.33.71": {
+     "responders": [
+      8004
+     ],
+     "detail": {
+      "8004": [
+       {
+        "len": 124,
+        "first": 240,
+        "hex": "f0000000010889107bb2ac5d307e08520ab931895af31ea5da1f42074291a3271395c4b7e900000000000000000000ff",
+        "version": "00000001",
+        "kind": "Retry",
+        "dt": 0.145,
+        "from": "45.154.33.71:8004",
+        "label": "sweep"
+       }
+      ]
+     }
+    }
+   },
+   "new_ports": []
   }
  ],
  "state": "running",
- "last_check_utc": "2026-12-31T23:42:16Z",
- "elapsed_s": 3937.6
+ "last_check_utc": "2026-12-31T23:55:05Z",
+ "elapsed_s": 4706.3
 }
