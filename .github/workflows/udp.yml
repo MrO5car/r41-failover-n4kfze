@@ -1,6 +1,5 @@
 name: r41-failover-quic-probe
 on:
-  push:
   workflow_dispatch:
 jobs:
   probe:
