@@ -1,0 +1,39 @@
+name: r41-failover-quic-probe
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.x'
+      - name: Python + aioquic + Go
+        run: |
+          python3 --version
+          python3 -m pip install --quiet aioquic cryptography
+          python3 -c "import aioquic, cryptography; print('aioquic', aioquic.__version__)"
+          go version
+      - name: Run R41 probe (9898 QUIC + UDP sweeps + gossip PING + TCP 8010)
+        run: python3 probe_r41.py
+      - name: Build quic_spoof
+        run: |
+          cd quic_spoof
+          go mod tidy
+          go build -o ../quic_spoof_bin .
+          ls -la ../quic_spoof_bin
+      - name: Run quic_spoof if 9898 replied (mode=reply, no state transfer)
+        run: python3 run_spoof_if_reply.py
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r41-results
+          path: |
+            probe_r41_result.json
+            spoof_result.json
+            spoof_*.json
+          if-no-files-found: ignore
