@@ -1,0 +1,27 @@
+name: r41-watch-9898
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      WATCH_MIN: "180"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.x'
+      - name: Python + aioquic + Go
+        run: |
+          python3 -m pip install --quiet aioquic cryptography
+          go version
+      - name: Build quic_spoof
+        run: |
+          cd quic_spoof
+          go mod tidy
+          go build -o ../quic_spoof_bin .
+      - name: Watch 9898
+        run: python3 watch_9898.py
