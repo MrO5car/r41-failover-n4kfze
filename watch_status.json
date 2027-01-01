@@ -1233,7 +1233,7 @@
    "new_ports": []
   }
  ],
- "state": "running",
- "last_check_utc": "2027-01-01T01:37:34Z",
- "elapsed_s": 10855.8
+ "state": "completed",
+ "last_check_utc": "2027-01-01T01:37:36Z",
+ "elapsed_s": 10857.1
 }
